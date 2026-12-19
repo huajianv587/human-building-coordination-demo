@@ -1,0 +1,30 @@
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and build artifacts
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# macOS and editor artifacts
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local environment files and demo exports
+.env
+.env.*
+out/
